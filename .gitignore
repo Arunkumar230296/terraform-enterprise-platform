@@ -6,8 +6,8 @@
 .terraform.lock.hcl
 
 # Terraform variables (secrets)
-*.tfvars
 *.tfvars.json
+terraform.tfvars.secret
 
 # Crash logs
 crash.log
